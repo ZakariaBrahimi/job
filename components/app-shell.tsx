@@ -6,6 +6,7 @@ import { Menu, Moon, Search, Sparkles, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useState } from "react";
 import { NAV } from "@/components/nav";
+import { BottomNav } from "@/components/bottom-nav";
 import { CommandMenu, useCommandMenu } from "@/components/command-menu";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
@@ -86,7 +87,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const mounted = useMounted();
 
   return (
-    <div className="flex min-h-dvh">
+    <div className="flex min-h-dvh overflow-x-clip">
       <aside className="sticky top-0 hidden h-dvh w-64 shrink-0 flex-col justify-between border-r border-border/60 bg-background/30 p-4 backdrop-blur-xl lg:flex">
         <div className="space-y-8">
           <Brand />
@@ -107,7 +108,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </Sheet>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-border/60 bg-background/40 px-4 backdrop-blur-xl md:px-8">
+        <header className="sticky top-0 z-30 flex h-14 items-center gap-2 border-b border-border/60 bg-background/40 px-3 backdrop-blur-xl sm:h-16 sm:gap-3 md:px-8">
           <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setMobile(true)}>
             <Menu />
           </Button>
@@ -116,20 +117,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             className="group flex h-9 w-full max-w-md cursor-pointer items-center gap-2 rounded-xl border bg-background/40 px-3 text-sm text-muted-foreground transition hover:border-primary/40 hover:bg-accent/40"
           >
             <Search className="size-4" />
-            <span className="flex-1 text-left">Search jobs, companies…</span>
+            <span className="flex-1 truncate text-left">Search jobs…</span>
             <kbd className="hidden rounded border px-1.5 py-0.5 font-mono text-[10px] sm:inline">⌘K</kbd>
           </button>
           <div className="ml-auto flex items-center gap-2">
             <Button variant="ghost" size="icon" onClick={() => setTheme(theme === "dark" ? "light" : "dark")} aria-label="Toggle theme">
               {mounted && theme === "light" ? <Moon /> : <Sun />}
             </Button>
-            <div className="flex size-9 items-center justify-center rounded-full bg-gradient-to-br from-chart-1 to-chart-5 text-sm font-semibold text-white">
+            <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-chart-1 to-chart-5 text-sm font-semibold text-white sm:size-9">
               {profile.name.charAt(0)}
             </div>
           </div>
         </header>
-        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 md:px-8 md:py-10">{children}</main>
+        <main className="mx-auto w-full max-w-7xl min-w-0 flex-1 px-4 pt-6 pb-32 md:px-8 md:py-10 lg:pb-10">{children}</main>
       </div>
+      <BottomNav />
       <CommandMenu open={open} setOpen={setOpen} />
     </div>
   );

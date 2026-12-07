@@ -58,7 +58,7 @@ export default function Overview() {
 
   return (
     <div className="space-y-8">
-      <FadeIn className="relative overflow-hidden rounded-3xl border bg-gradient-to-br from-primary/20 via-card to-chart-2/10 p-8 md:p-10">
+      <FadeIn className="relative overflow-hidden rounded-3xl border bg-gradient-to-br from-primary/20 via-card to-chart-2/10 p-6 sm:p-8 md:p-10">
         <div className="absolute -top-24 -right-24 size-72 rounded-full bg-primary/30 blur-3xl" />
         <div className="absolute -bottom-32 left-1/3 size-72 rounded-full bg-chart-2/20 blur-3xl" />
         <div className="relative flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
@@ -66,14 +66,14 @@ export default function Overview() {
             <div className="inline-flex items-center gap-2 rounded-full border bg-background/40 px-3 py-1 text-xs backdrop-blur">
               <Sparkles className="size-3.5 text-primary" /> Your AI job agent · Gulf & Levant
             </div>
-            <h1 className="text-gradient text-4xl font-semibold tracking-tight md:text-5xl">
+            <h1 className="text-gradient text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
               {mounted ? greet : "Hello"}, {profile.name}
             </h1>
             <p className="max-w-xl text-muted-foreground">
               {jobs.length} Product Management roles found so far. Review them, apply to the best, and let the agent handle the rest every morning.
             </p>
           </div>
-          <div className="flex gap-2">
+          <div className="grid grid-cols-2 gap-2 sm:flex">
             <Button asChild size="lg">
               <Link href="/jobs">
                 Review jobs <ArrowRight />
@@ -86,21 +86,21 @@ export default function Overview() {
         </div>
       </FadeIn>
 
-      <Stagger className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4" delay={0.1}>
+      <Stagger className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4" delay={0.1}>
         {stats.map((s) => (
           <StaggerItem key={s.label}>
             <SpotlightCard>
               <Card className="relative overflow-hidden">
                 <div className={`absolute -top-12 -right-12 size-36 rounded-full bg-gradient-to-br ${s.tone} to-transparent blur-2xl`} />
-                <CardHeader className="relative flex-row items-center justify-between">
-                  <CardDescription>{s.label}</CardDescription>
-                  <div className="flex size-9 items-center justify-center rounded-xl border bg-background/50">
+                <CardHeader className="relative flex-row items-center justify-between px-4 sm:px-5">
+                  <CardDescription className="text-xs sm:text-sm">{s.label}</CardDescription>
+                  <div className="flex size-8 sm:size-9 items-center justify-center rounded-xl border bg-background/50">
                     <s.icon className="size-4 text-primary" />
                   </div>
                 </CardHeader>
-                <CardContent className="relative">
-                  <AnimatedNumber value={s.value} className="text-4xl font-semibold tracking-tight tabular-nums" />
-                  <p className="mt-1 text-xs text-muted-foreground">{s.hint}</p>
+                <CardContent className="relative px-4 sm:px-5">
+                  <AnimatedNumber value={s.value} className="text-3xl sm:text-4xl font-semibold tracking-tight tabular-nums" />
+                  <p className="mt-1 truncate text-[11px] text-muted-foreground sm:text-xs">{s.hint}</p>
                 </CardContent>
               </Card>
             </SpotlightCard>
@@ -126,7 +126,7 @@ export default function Overview() {
                       </linearGradient>
                     </defs>
                     <XAxis type="number" hide allowDecimals={false} />
-                    <YAxis type="category" dataKey="name" width={120} tickLine={false} axisLine={false} tick={{ fill: "var(--muted-foreground)", fontSize: 12 }} />
+                    <YAxis type="category" dataKey="name" width={110} tickLine={false} axisLine={false} tick={{ fill: "var(--muted-foreground)", fontSize: 12 }} />
                     <Tooltip cursor={{ fill: "color-mix(in oklch, var(--primary) 8%, transparent)" }} content={<ChartTip />} />
                     <Bar dataKey="value" fill="url(#bar)" radius={[0, 8, 8, 0]} barSize={22} animationDuration={1200} />
                   </BarChart>
@@ -141,7 +141,7 @@ export default function Overview() {
               <CardTitle>Sources</CardTitle>
               <CardDescription>Platforms the agent found roles on</CardDescription>
             </CardHeader>
-            <CardContent className="flex items-center gap-4">
+            <CardContent className="flex flex-col items-center gap-4 sm:flex-row">
               <div className="relative size-40 shrink-0">
                 {mounted && (
                   <ResponsiveContainer width="100%" height="100%">
@@ -158,7 +158,7 @@ export default function Overview() {
                   <span className="text-[11px] text-muted-foreground">sources</span>
                 </div>
               </div>
-              <ul className="flex-1 space-y-2 text-sm">
+              <ul className="w-full flex-1 space-y-2 text-sm">
                 {byPlatform.map((p, i) => (
                   <li key={p.name} className="flex items-center gap-2">
                     <span className="size-2.5 rounded-full" style={{ background: COLORS[i % COLORS.length] }} />

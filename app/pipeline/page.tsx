@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { AnimatePresence, LayoutGroup, motion } from "motion/react";
 import { toast } from "sonner";
-import { GripVertical } from "lucide-react";
+import { ChevronRight, GripVertical } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { CompanyLogo } from "@/components/job-card";
 import { JobSheet } from "@/components/job-sheet";
@@ -17,12 +17,49 @@ export default function Pipeline() {
   const [drag, setDrag] = useState<string | null>(null);
   const [over, setOver] = useState<Status | null>(null);
   const [openId, setOpenId] = useState<string | null>(null);
+  const [mcol, setMcol] = useState<Status>("found");
 
   return (
     <>
-      <PageHeader eyebrow="Track" title="Pipeline" description="Drag cards between columns as your applications move forward. Changes are saved in this browser." />
+      <PageHeader eyebrow="Track" title="Pipeline" description="Move applications forward as they progress. Changes are saved in this browser." />
+
+      {/* Mobile: one column at a time, tap a card to change its status */}
+      <div className="md:hidden">
+        <div className="scrollbar-thin -mx-4 mb-4 flex gap-2 overflow-x-auto px-4 pb-1">
+          {COLUMNS.map((c) => {
+            const n = jobs.filter((j) => j.status === c).length;
+            const on = mcol === c;
+            return (
+              <button key={c} onClick={() => setMcol(c)} className={cn("relative flex shrink-0 cursor-pointer items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-medium transition", on ? "border-transparent text-primary-foreground" : "text-muted-foreground")}>
+                {on && <motion.span layoutId="m-col" className="absolute inset-0 rounded-full bg-primary" transition={{ type: "spring", stiffness: 400, damping: 32 }} />}
+                <span className={cn("relative size-2 rounded-full", STATUS_META[c].dot)} />
+                <span className="relative">{STATUS_META[c].label}</span>
+                <span className={cn("relative rounded-full px-1.5 text-[11px] tabular-nums", on ? "bg-black/15" : "bg-muted")}>{n}</span>
+              </button>
+            );
+          })}
+        </div>
+        <AnimatePresence mode="wait">
+          <motion.div key={mcol} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }} className="space-y-2">
+            {jobs.filter((j) => j.status === mcol).map((j) => (
+              <button key={j.id} onClick={() => setOpenId(j.id)} className="glass flex w-full cursor-pointer items-center gap-3 rounded-2xl p-3 text-left active:scale-[0.98] transition">
+                <CompanyLogo company={j.company} size="size-10" />
+                <div className="min-w-0 flex-1">
+                  <p className="truncate text-sm font-medium">{j.title}</p>
+                  <p className="truncate text-xs text-muted-foreground">{COUNTRIES[j.country].flag} {j.company}</p>
+                </div>
+                <ChevronRight className="size-4 text-muted-foreground" />
+              </button>
+            ))}
+            {jobs.every((j) => j.status !== mcol) && (
+              <div className="rounded-2xl border border-dashed p-10 text-center text-sm text-muted-foreground">Nothing here yet. Open a job and change its status to move it.</div>
+            )}
+          </motion.div>
+        </AnimatePresence>
+      </div>
+
       <LayoutGroup>
-        <div className="scrollbar-thin -mx-4 flex gap-4 overflow-x-auto px-4 pb-6 md:-mx-8 md:px-8">
+        <div className="scrollbar-thin -mx-4 hidden gap-4 md:flex overflow-x-auto px-4 pb-6 md:-mx-8 md:px-8">
           {COLUMNS.map((col, ci) => {
             const items = jobs.filter((j) => j.status === col);
             const m = STATUS_META[col];

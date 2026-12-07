@@ -21,7 +21,7 @@ export function JobSheet({ job, onOpenChange }: { job: Job | null; onOpenChange:
       <SheetContent>
         {job && (
           <>
-            <SheetHeader>
+            <SheetHeader className="pt-[max(1.5rem,env(safe-area-inset-top))]">
               <div className="flex items-center gap-4 pr-8">
                 <CompanyLogo company={job.company} size="size-14" />
                 <div className="min-w-0">
@@ -46,7 +46,7 @@ export function JobSheet({ job, onOpenChange }: { job: Job | null; onOpenChange:
 
             <div className="px-6">
               <p className="mb-2 text-xs font-medium tracking-wider text-muted-foreground uppercase">Status</p>
-              <div className="flex flex-wrap gap-1.5">
+              <div className="scrollbar-thin -mx-6 flex gap-1.5 overflow-x-auto px-6 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
                 {FLOW.map((s) => {
                   const active = job.status === s;
                   return (
@@ -57,7 +57,7 @@ export function JobSheet({ job, onOpenChange }: { job: Job | null; onOpenChange:
                         toast.success(`Moved to ${STATUS_META[s].label}`, { description: `${job.title} · ${job.company}` });
                       }}
                       className={cn(
-                        "relative cursor-pointer rounded-full border px-3 py-1 text-xs font-medium transition",
+                        "relative shrink-0 cursor-pointer rounded-full border px-3 py-1.5 text-xs font-medium transition",
                         active ? "border-transparent text-primary-foreground" : "text-muted-foreground hover:text-foreground hover:border-primary/40"
                       )}
                     >
@@ -78,7 +78,7 @@ export function JobSheet({ job, onOpenChange }: { job: Job | null; onOpenChange:
                   <MessageSquareQuote /> Answers
                 </TabsTrigger>
               </TabsList>
-              <ScrollArea className="h-[calc(100dvh-26rem)]">
+              <ScrollArea className="h-[calc(100dvh-24rem)] min-h-48">
                 <TabsContent value="letter">
                   {job.coverLetter ? (
                     <div className="relative rounded-xl border bg-background/40 p-4">
@@ -111,7 +111,7 @@ export function JobSheet({ job, onOpenChange }: { job: Job | null; onOpenChange:
               </ScrollArea>
             </Tabs>
 
-            <div className="flex gap-2 border-t p-4">
+            <div className="flex gap-2 border-t p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
               <Button asChild className="flex-1">
                 <a href={job.url} target="_blank" rel="noreferrer">
                   Open posting <ExternalLink />

@@ -31,11 +31,11 @@ export function JobCard({ job, onOpen }: { job: Job; onOpen: () => void }) {
   const M = methodIcon[job.applyMethod];
   const c = COUNTRIES[job.country];
   return (
-    <motion.div layout className="h-full" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.95 }} transition={{ type: "spring", stiffness: 300, damping: 30 }}>
+    <motion.div layout className="h-full min-w-0" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.95 }} transition={{ type: "spring", stiffness: 300, damping: 30 }}>
       <SpotlightCard className="h-full">
         <button
           onClick={onOpen}
-          className="glass flex h-full w-full cursor-pointer flex-col gap-4 rounded-2xl p-5 text-left transition duration-300 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-2xl hover:shadow-primary/10"
+          className="glass flex h-full w-full min-w-0 cursor-pointer flex-col gap-4 rounded-2xl p-4 sm:p-5 text-left transition duration-300 hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-2xl hover:shadow-primary/10"
         >
           <div className="flex items-start gap-3">
             <CompanyLogo company={job.company} />

@@ -14,14 +14,14 @@ function SheetContent({ className, children, side = "right", ...props }: React.C
       <SheetPrimitive.Overlay className="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=closed]:animate-out data-[state=closed]:fade-out-0" />
       <SheetPrimitive.Content
         className={cn(
-          "fixed inset-y-0 z-50 flex h-full w-full flex-col gap-4 border-border bg-popover/95 shadow-2xl backdrop-blur-xl transition ease-in-out data-[state=open]:animate-in data-[state=open]:duration-500 data-[state=closed]:animate-out data-[state=closed]:duration-300 sm:max-w-xl",
+          "fixed inset-y-0 z-50 flex h-dvh w-full flex-col gap-4 border-border bg-popover/95 shadow-2xl backdrop-blur-xl transition ease-in-out data-[state=open]:animate-in data-[state=open]:duration-500 data-[state=closed]:animate-out data-[state=closed]:duration-300 sm:max-w-xl",
           side === "right" ? "right-0 border-l data-[state=open]:slide-in-from-right data-[state=closed]:slide-out-to-right" : "left-0 border-r data-[state=open]:slide-in-from-left data-[state=closed]:slide-out-to-left",
           className
         )}
         {...props}
       >
         {children}
-        <SheetPrimitive.Close className="absolute top-4 right-4 rounded-md p-1 opacity-70 transition hover:bg-accent hover:opacity-100 cursor-pointer">
+        <SheetPrimitive.Close className="absolute top-[max(1rem,env(safe-area-inset-top))] right-4 rounded-md bg-background/60 p-1.5 opacity-70 transition hover:bg-accent hover:opacity-100 cursor-pointer">
           <XIcon className="size-4" />
           <span className="sr-only">Close</span>
         </SheetPrimitive.Close>

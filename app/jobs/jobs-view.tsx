@@ -45,14 +45,14 @@ export function JobsView() {
     <>
       <PageHeader eyebrow="Discover" title="Jobs" description={`${jobs.length} Product Management roles across the Gulf & Levant, collected by your daily agent.`} />
 
-      <div className="glass sticky top-20 z-20 mb-6 flex flex-col gap-3 rounded-2xl p-3 md:flex-row md:items-center">
+      <div className="glass z-20 mb-6 flex flex-col gap-3 rounded-2xl p-3 md:sticky md:top-20 md:flex-row md:items-center">
         <div className="flex flex-1 items-center gap-2">
           <SlidersHorizontal className="ml-1 size-4 text-muted-foreground" />
           <Input placeholder="Filter by title, company, tag…" value={q} onChange={(e) => setQ(e.target.value)} className="border-0 bg-transparent shadow-none focus-visible:ring-0" />
         </div>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="grid grid-cols-2 items-center gap-2 sm:flex sm:flex-wrap">
           <Select value={country} onValueChange={(v) => setCountry(v as typeof country)}>
-            <SelectTrigger className="w-40"><SelectValue /></SelectTrigger>
+            <SelectTrigger className="w-full sm:w-40"><SelectValue /></SelectTrigger>
             <SelectContent>
               <SelectItem value="all">🌍 All countries</SelectItem>
               {presentCountries.map((c) => (
@@ -61,20 +61,20 @@ export function JobsView() {
             </SelectContent>
           </Select>
           <Select value={seniority} onValueChange={setSeniority}>
-            <SelectTrigger className="w-36"><SelectValue /></SelectTrigger>
+            <SelectTrigger className="w-full sm:w-36"><SelectValue /></SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All levels</SelectItem>
               {["Associate", "Mid", "Senior", "Lead"].map((s) => <SelectItem key={s} value={s}>{s}</SelectItem>)}
             </SelectContent>
           </Select>
           <Select value={status} onValueChange={(v) => setStatusF(v as typeof status)}>
-            <SelectTrigger className="w-36"><SelectValue /></SelectTrigger>
+            <SelectTrigger className="w-full sm:w-36"><SelectValue /></SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All statuses</SelectItem>
               {(Object.keys(STATUS_META) as Status[]).map((s) => <SelectItem key={s} value={s}>{STATUS_META[s].label}</SelectItem>)}
             </SelectContent>
           </Select>
-          <div className="flex rounded-lg bg-muted p-1">
+          <div className="flex w-fit justify-self-end rounded-lg bg-muted p-1">
             {(["grid", "list"] as const).map((v) => (
               <button key={v} onClick={() => setView(v)} className={cn("relative cursor-pointer rounded-md p-1.5", view === v ? "text-foreground" : "text-muted-foreground")}>
                 {view === v && <motion.span layoutId="view-toggle" className="absolute inset-0 rounded-md bg-background shadow-sm" />}
@@ -90,7 +90,7 @@ export function JobsView() {
           <Button variant="outline" onClick={() => { setQ(""); setCountry("all"); setStatusF("all"); setSeniority("all"); }}>Clear filters</Button>
         </EmptyState>
       ) : view === "grid" ? (
-        <motion.div layout className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <motion.div layout className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {filtered.map((j) => <JobCard key={j.id} job={j} onOpen={() => open(j.id)} />)}
           </AnimatePresence>
