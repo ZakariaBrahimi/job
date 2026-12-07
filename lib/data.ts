@@ -77,7 +77,6 @@ export const COUNTRIES = {
   OM: { name: "Oman", flag: "🇴🇲" },
   JO: { name: "Jordan", flag: "🇯🇴" },
   LB: { name: "Lebanon", flag: "🇱🇧" },
-  IQ: { name: "Iraq", flag: "🇮🇶" },
 } as const;
 export type CountryCode = keyof typeof COUNTRIES;
 
