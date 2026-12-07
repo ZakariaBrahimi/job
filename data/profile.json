@@ -1,0 +1,24 @@
+{
+  "name": "Zakaria",
+  "headline": "Product Manager",
+  "cvUploaded": false,
+  "countries": [
+    "AE",
+    "SA",
+    "QA",
+    "KW",
+    "BH",
+    "OM",
+    "JO",
+    "LB",
+    "IQ"
+  ],
+  "seniority": [
+    "Mid",
+    "Senior"
+  ],
+  "runTime": "08:00",
+  "timezone": "Africa/Algiers",
+  "emailMode": "draft",
+  "remote": true
+}
