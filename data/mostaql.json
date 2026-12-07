@@ -1,5 +1,59 @@
 [
   {
+    "id": "mq-1277955",
+    "title": "مدير مشاريع وتشغيل لإدارة عدة مشاريع ومستقلين",
+    "url": "https://mostaql.com/project/1277955",
+    "category": "إدارة مشاريع · ClickUp/Notion",
+    "budgetMin": 0,
+    "budgetMax": 0,
+    "proposals": null,
+    "postedAt": null,
+    "match": 82,
+    "suggestedPrice": 500,
+    "suggestedDays": 30,
+    "note": "Manage several projects and freelancers; mentions Notion, ClickUp, Trello or Asana. Found via search; Mostaql blocks automated checks, so open it first and press 'Mark closed' if it has closed.",
+    "proposal": "مرحبًا،\n\nأعمل مدير منتج في MizaniyaPay حيث أنسق ثلاثة فرق متعددة التخصصات، وأدير الأولويات ومواعيد التسليم والتقارير للإدارة. بنيت مساحة عمل ClickUp للشركة من الصفر، وجهزت في 2026 مساحة عمل لشركة سعودية بأقسام التسويق والمنتج مع لوحات متابعة وتقارير.\n\nكيف سأدير مشاريعكم والمستقلين:\n- مساحة عمل موحدة (ClickUp أو Notion حسب تفضيلكم) بمشروع لكل عميل وقوالب مهام جاهزة.\n- توزيع المهام بوضوح مع مواعيد تسليم ومعايير قبول لكل مهمة.\n- متابعة يومية قصيرة مع المستقلين، وتقرير أسبوعي لكم بالإنجاز والتأخير والمخاطر.\n- لوحة متابعة تعرض حمل كل مستقل وحالة كل مشروع في أي وقت.\n\nأعمل عن بعد بالعربية والإنجليزية والفرنسية ومتاح للبدء فورًا.\n\nتحياتي،\nزكريا عبد الصمد براهيمي",
+    "answers": [
+      {
+        "q": "ما الأدوات التي تستخدمها؟",
+        "a": "ClickUp يوميًا (بنيت مساحتي عمل من الصفر)، وأعمل أيضًا على Notion وTrello، مع أدوات التحليل Mixpanel وGA4."
+      }
+    ],
+    "questionsForClient": [
+      "كم عدد المشاريع والمستقلين حاليًا؟",
+      "ما الأداة المعتمدة الآن؟",
+      "ما عدد الساعات الأسبوعية المتوقعة؟"
+    ],
+    "status": "new"
+  },
+  {
+    "id": "mq-1284243",
+    "title": "متخصص تحليل أعمال ومتطلبات برمجية لإعداد وثائق مشروع تقني",
+    "url": "https://mostaql.com/project/1284243",
+    "category": "تحليل متطلبات · PRD",
+    "budgetMin": 0,
+    "budgetMax": 0,
+    "proposals": null,
+    "postedAt": null,
+    "match": 84,
+    "suggestedPrice": 450,
+    "suggestedDays": 10,
+    "note": "Wants BRD, FRD, SRS, user stories with acceptance criteria, business rules, traceability matrix, and a list of open questions before development. Found via search; Mostaql blocks automated checks, so open it first and press 'Mark closed' if it has closed.",
+    "proposal": "مرحبًا،\n\nكتابة المتطلبات جزء أساسي من عملي اليومي مدير منتج في MizaniyaPay، وقبلها في Yassir، وبدأت مسيرتي مطور Full-Stack، فأكتب وثائق يفهمها المطورون ويقدّرون بها العمل دون غموض.\n\nما سأسلمه:\n- BRD: حاجة العمل والنطاق وأصحاب المصلحة.\n- FRD/SRS: المتطلبات الوظيفية وغير الوظيفية، حالات الاستخدام، ومصفوفة الصلاحيات.\n- قصص المستخدم مع معايير القبول لكل قصة.\n- توثيق قواعد العمل ومصفوفة تتبع المتطلبات (RTM).\n- قائمة بالأسئلة والتعارضات المفتوحة قبل بدء التطوير.\n\nالمدة 10 أيام على مرحلتين، مع مراجعة بعد كل مرحلة.\n\nتحياتي،\nزكريا عبد الصمد براهيمي",
+    "answers": [
+      {
+        "q": "هل لديك نماذج سابقة؟",
+        "a": "أكتب PRDs وقصص المستخدم يوميًا، ويمكنني مشاركة نموذج مختصر بعد إخفاء البيانات الحساسة."
+      }
+    ],
+    "questionsForClient": [
+      "ما طبيعة المشروع التقني والمستخدمين المستهدفين؟",
+      "هل توجد وثائق أو تصاميم أولية؟",
+      "هل الوثائق بالعربية أم بالإنجليزية؟"
+    ],
+    "status": "new"
+  },
+  {
     "id": "mq-1288213",
     "title": "بناء سيستم Clickup",
     "url": "https://mostaql.com/project/1288213",
@@ -83,7 +137,7 @@
       "هل المطلوب أيضًا تصميم معماري تقني كامل أم وثيقة المنتج أولًا؟",
       "ما الموعد المستهدف لإطلاق MVP؟"
     ],
-    "status": "new"
+    "status": "skipped"
   },
   {
     "id": "mq-1234220",
@@ -110,7 +164,7 @@
       "كم عدد أفراد فريق التطوير وما التقنيات المستخدمة؟",
       "ما الأداة المستخدمة حاليًا لإدارة المهام؟"
     ],
-    "status": "new"
+    "status": "skipped"
   },
   {
     "id": "mq-1190841",
@@ -131,6 +185,6 @@
       "ما نوع المشاريع الرقمية وعددها؟",
       "ما مدة التعاون المتوقعة؟"
     ],
-    "status": "new"
+    "status": "skipped"
   }
 ]
