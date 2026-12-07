@@ -41,8 +41,8 @@ export default function Mostaql() {
                         <CardTitle dir="auto" className="text-lg leading-snug">{p.title}</CardTitle>
                         <div className="flex flex-wrap gap-1.5">
                           <Badge variant="secondary">{p.category}</Badge>
-                          <Badge variant="outline"><Coins /> ${p.budgetMin}–${p.budgetMax}</Badge>
-                          <Badge variant="outline"><Users /> {p.proposals} proposals</Badge>
+                          <Badge variant="outline"><Coins /> {p.budgetMax ? `$${p.budgetMin}–${p.budgetMax}` : "Budget: see page"}</Badge>
+                          {p.proposals != null && <Badge variant="outline"><Users /> {p.proposals} proposals</Badge>}
                           <Badge variant="success">{p.match}% match</Badge>
                         </div>
                       </div>
@@ -54,6 +54,8 @@ export default function Mostaql() {
                   </CardHeader>
                   <motion.div initial={false} animate={{ height: open ? "auto" : 0, opacity: open ? 1 : 0 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} className="overflow-hidden">
                     <CardContent className="space-y-4">
+                      {p.note && <p className="text-xs text-muted-foreground">{p.note}</p>}
+                      <Button size="sm" variant="outline" asChild><a href={p.url} target="_blank" rel="noreferrer">Open on Mostaql</a></Button>
                       <div className="relative rounded-xl border bg-background/40 p-4">
                         <Button size="sm" variant="ghost" className="absolute top-2 left-2" onClick={() => copy(p.proposal, p.id)}>
                           {copied === p.id ? <Check /> : <Copy />}

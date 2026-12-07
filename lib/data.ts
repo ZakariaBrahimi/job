@@ -33,8 +33,9 @@ export type MostaqlProject = {
   category: string;
   budgetMin: number;
   budgetMax: number;
-  proposals: number;
-  postedAt: string;
+  proposals: number | null;
+  postedAt: string | null;
+  note?: string;
   match: number;
   suggestedPrice: number;
   suggestedDays: number;
