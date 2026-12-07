@@ -46,7 +46,7 @@ export default function Settings() {
           <Card className="h-full">
             <CardHeader>
               <CardTitle className="flex items-center gap-2"><Globe2 className="size-4 text-primary" /> Target countries</CardTitle>
-              <CardDescription>Gulf & Levant. Maghreb, Egypt, Sudan and Libya are excluded.</CardDescription>
+              <CardDescription>Gulf & Levant. Maghreb, Egypt, Sudan, Libya and Iraq are excluded.</CardDescription>
             </CardHeader>
             <CardContent className="flex flex-wrap gap-2">
               {(Object.keys(COUNTRIES) as CountryCode[]).map((c) => {
@@ -64,6 +64,19 @@ export default function Settings() {
                   </button>
                 );
               })}
+            </CardContent>
+          </Card>
+        </FadeIn>
+        <FadeIn delay={0.12}>
+          <Card className="h-full">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"><Bot className="size-4 text-primary" /> Roles searched</CardTitle>
+              <CardDescription>Product, Agile and ClickUp roles the daily run looks for</CardDescription>
+            </CardHeader>
+            <CardContent className="flex flex-wrap gap-2">
+              {(profile.roles ?? []).map((r) => (
+                <span key={r} className="rounded-xl border border-primary/50 bg-primary/15 px-3 py-2 text-sm">{r}</span>
+              ))}
             </CardContent>
           </Card>
         </FadeIn>

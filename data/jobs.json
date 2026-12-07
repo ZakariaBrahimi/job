@@ -125,7 +125,7 @@
         "a": "[Your answer needed: the posting says visa sponsorship is not available, but relocation is allowed.]"
       }
     ],
-    "note": "No visa sponsorship Verified open on 2026-12-07."
+    "note": "No visa sponsorship. Verified open on 2026-12-07."
   },
   {
     "id": "phazero-ai-pm-om",
@@ -249,7 +249,7 @@
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
     ],
-    "note": "6-month renewable contract Could not verify if still open: the site blocks automated checks (2026-12-07)."
+    "note": "6-month renewable contract. Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "discovered-pm2",
@@ -677,7 +677,7 @@
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
     ],
-    "note": "Asks for 3+ years in the HR/ERP domain Could not verify if still open: the site blocks automated checks (2026-12-07)."
+    "note": "Asks for 3+ years in the HR/ERP domain. Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "zaincash-pm",
@@ -1195,5 +1195,207 @@
       }
     ],
     "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "salary": null,
+    "applyMethod": "portal",
+    "status": "prepared",
+    "foundAt": "2026-12-07",
+    "postedAt": null,
+    "id": "emirates-tpo-customer",
+    "title": "Technical Product Owner – Customer",
+    "company": "Emirates Group",
+    "city": "Dubai",
+    "country": "AE",
+    "platform": "Emirates Careers",
+    "url": "https://external.emiratesgroupcareers.com/en_US/careersmarketplace/JobDetail/Technical-Product-Owner-Customer/24772",
+    "seniority": "Mid",
+    "tags": [
+      "Product Owner",
+      "Agile",
+      "SAFe",
+      "Aviation",
+      "On-site"
+    ],
+    "match": 72,
+    "note": "Asks for 5+ years in IT, 2+ years as a Product Owner/Manager and CSPO/SAFe/PSPO certification (you have none listed yet). Verified open on 2026-12-07.",
+    "coverLetter": "Dear Hiring Team,\n\nI am applying for the Technical Product Owner – Customer role at Emirates. Working team-facing with engineers to deliver customer-facing change at pace is what I do every day, and I would like to do it for one of the most recognised customer experiences in the world.\n\nAt MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience in a high-volume consumer app, and before product I worked as a full-stack engineer, which helps me write technical stories engineers can pick up without guesswork.\n\nI also set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) so that sprint outcomes are measured in user behaviour, not just tickets closed. I built MizaniyaPay's ClickUp workspace from scratch (spaces, workflows, sprint boards, dashboards and automations), and in 2026 I set up a Saudi company's ClickUp workspace as a remote freelance project, with dedicated spaces for marketing and product plus management dashboards and reporting.\n\nI have worked in Scrum rather than a scaled framework, and I am ready to complete PSPO or SAFe POPM certification if it is required for the role.\n\nI work in Arabic, English and French and would welcome a conversation.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "It is a team-facing Product Owner role on customer experience, which matches what I do at MizaniyaPay: owning the backlog for consumer and merchant products and delivering with three cross-functional teams."
+      },
+      {
+        "q": "Describe your Product Owner experience.",
+        "a": "At MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives. At Yassir (YC W20) I owned the trip request and rider–driver matching experience."
+      },
+      {
+        "q": "Are you CSPO/PSPO/SAFe certified?",
+        "a": "Not yet. I have practised Scrum hands-on for several years and am ready to complete PSPO or SAFe POPM certification."
+      },
+      {
+        "q": "How do you work with engineering teams?",
+        "a": "I write clear technical user stories with acceptance criteria (my background is full-stack engineering), refine the backlog with the team before planning, and track delivery on sprint boards and dashboards in ClickUp."
+      }
+    ]
+  },
+  {
+    "salary": null,
+    "applyMethod": "portal",
+    "status": "prepared",
+    "foundAt": "2026-12-07",
+    "postedAt": "2026-05-13",
+    "id": "masterworks-scrum-master",
+    "title": "Scrum Master",
+    "company": "Master-Works",
+    "city": "Riyadh",
+    "country": "SA",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/masterworksco/jobs/view/1654A66230",
+    "seniority": "Mid",
+    "tags": [
+      "Scrum Master",
+      "Agile",
+      "ClickUp"
+    ],
+    "match": 64,
+    "note": "Posted May 2026, may be filled. Could not verify if still open: the site blocks automated checks (2026-12-07).",
+    "coverLetter": "Dear Hiring Team,\n\nI am applying for the Scrum Master role at Master-Works. I come to Agile delivery from the product side, so I care about the ceremonies because they are how a team ships the right thing, not as rituals.\n\nAt MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives. I coach the team on writing and splitting stories, keep the board honest, and remove blockers with operations, marketing and leadership.\n\nI built MizaniyaPay's ClickUp workspace from scratch (spaces, workflows, sprint boards, dashboards and automations), and in 2026 I set up a Saudi company's ClickUp workspace as a remote freelance project, with dedicated spaces for marketing and product plus management dashboards and reporting. I also set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) so that sprint outcomes are measured in user behaviour, not just tickets closed.\n\nI do not yet hold a Scrum certification and am happy to complete PSM I. I work in Arabic, English and French and would welcome a conversation.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "I already run the Scrum rituals for three cross-functional teams at MizaniyaPay and want to focus on helping teams deliver well."
+      },
+      {
+        "q": "Describe your Agile experience.",
+        "a": "At MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "ClickUp (I built two company workspaces from scratch, with sprint boards, dashboards, automations and reporting), plus Mixpanel, PostHog, Clarity, Firebase and GA4 for measuring outcomes."
+      },
+      {
+        "q": "Are you certified (PSM/CSM/SAFe)?",
+        "a": "Not yet; I am ready to complete PSM I."
+      }
+    ]
+  },
+  {
+    "salary": null,
+    "applyMethod": "portal",
+    "status": "prepared",
+    "foundAt": "2026-12-07",
+    "postedAt": "2026-06-29",
+    "id": "tawantech-scrum-master",
+    "title": "Scrum Master",
+    "company": "TAWANTECH",
+    "city": "Riyadh",
+    "country": "SA",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/tawantech/jobs/view/9FFD35C640",
+    "seniority": "Mid",
+    "tags": [
+      "Scrum Master",
+      "Agile"
+    ],
+    "match": 62,
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07).",
+    "coverLetter": "Dear Hiring Team,\n\nI am applying for the Scrum Master role at TAWANTECH. I come to Agile delivery from the product side, so I care about the ceremonies because they are how a team ships the right thing, not as rituals.\n\nAt MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives. I coach the team on writing and splitting stories, keep the board honest, and remove blockers with operations, marketing and leadership.\n\nI built MizaniyaPay's ClickUp workspace from scratch (spaces, workflows, sprint boards, dashboards and automations), and in 2026 I set up a Saudi company's ClickUp workspace as a remote freelance project, with dedicated spaces for marketing and product plus management dashboards and reporting. I also set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) so that sprint outcomes are measured in user behaviour, not just tickets closed.\n\nI do not yet hold a Scrum certification and am happy to complete PSM I. I work in Arabic, English and French and would welcome a conversation.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "I already run the Scrum rituals for three cross-functional teams at MizaniyaPay and want to focus on helping teams deliver well."
+      },
+      {
+        "q": "Describe your Agile experience.",
+        "a": "At MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "ClickUp (I built two company workspaces from scratch, with sprint boards, dashboards, automations and reporting), plus Mixpanel, PostHog, Clarity, Firebase and GA4 for measuring outcomes."
+      },
+      {
+        "q": "Are you certified (PSM/CSM/SAFe)?",
+        "a": "Not yet; I am ready to complete PSM I."
+      }
+    ]
+  },
+  {
+    "salary": null,
+    "applyMethod": "portal",
+    "status": "prepared",
+    "foundAt": "2026-12-07",
+    "postedAt": null,
+    "id": "gt-agile-delivery-lead",
+    "title": "Agile Delivery Lead",
+    "company": "Confidential (via GulfTalent)",
+    "city": "Dubai",
+    "country": "AE",
+    "platform": "GulfTalent",
+    "url": "https://www.gulftalent.com/uae/jobs/agile-delivery-lead-605019",
+    "seniority": "Senior",
+    "tags": [
+      "Agile",
+      "Delivery",
+      "ClickUp"
+    ],
+    "match": 60,
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07).",
+    "coverLetter": "Dear Hiring Team,\n\nI am applying for the Agile Delivery Lead role at your company. I come to Agile delivery from the product side, so I care about the ceremonies because they are how a team ships the right thing, not as rituals.\n\nAt MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives. I coach the team on writing and splitting stories, keep the board honest, and remove blockers with operations, marketing and leadership.\n\nI built MizaniyaPay's ClickUp workspace from scratch (spaces, workflows, sprint boards, dashboards and automations), and in 2026 I set up a Saudi company's ClickUp workspace as a remote freelance project, with dedicated spaces for marketing and product plus management dashboards and reporting. I also set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) so that sprint outcomes are measured in user behaviour, not just tickets closed.\n\nI do not yet hold a Scrum certification and am happy to complete PSM I. I work in Arabic, English and French and would welcome a conversation.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "I already run the Scrum rituals for three cross-functional teams at MizaniyaPay and want to focus on helping teams deliver well."
+      },
+      {
+        "q": "Describe your Agile experience.",
+        "a": "At MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "ClickUp (I built two company workspaces from scratch, with sprint boards, dashboards, automations and reporting), plus Mixpanel, PostHog, Clarity, Firebase and GA4 for measuring outcomes."
+      },
+      {
+        "q": "Are you certified (PSM/CSM/SAFe)?",
+        "a": "Not yet; I am ready to complete PSM I."
+      }
+    ]
+  },
+  {
+    "salary": null,
+    "applyMethod": "portal",
+    "status": "prepared",
+    "foundAt": "2026-12-07",
+    "postedAt": null,
+    "id": "gt-tpo-ai-tooling",
+    "title": "Technical Product Owner – AI Tooling",
+    "company": "Confidential (via GulfTalent)",
+    "city": "Dubai",
+    "country": "AE",
+    "platform": "GulfTalent",
+    "url": "https://www.gulftalent.com/uae/jobs/technical-product-owner-ai-tooling-653444",
+    "seniority": "Mid",
+    "tags": [
+      "Product Owner",
+      "AI",
+      "Automation"
+    ],
+    "match": 66,
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07).",
+    "coverLetter": "Dear Hiring Team,\n\nI am applying for the Technical Product Owner – AI Tooling role. I use AI and automation tools daily in product work and would like to own them as a product.\n\nAt MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives. Before product I worked as a full-stack engineer, so I can write technical stories and talk through trade-offs with engineers.\n\nI also set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) so that sprint outcomes are measured in user behaviour, not just tickets closed. I built MizaniyaPay's ClickUp workspace from scratch (spaces, workflows, sprint boards, dashboards and automations), and in 2026 I set up a Saudi company's ClickUp workspace as a remote freelance project, with dedicated spaces for marketing and product plus management dashboards and reporting.\n\nI work in Arabic, English and French and would welcome a conversation.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "It combines Product Owner work with AI and automation tooling, which I already use daily: workflow automations in ClickUp and AI tools across discovery, specs and analysis."
+      },
+      {
+        "q": "Describe your Product Owner experience.",
+        "a": "At MizaniyaPay I am the Product Manager for a payments ecosystem (consumer wallet, merchant platform and a nationwide agent network). I lead three cross-functional teams, own the backlog, write requirements and user stories, and run the sprint rituals: planning, stand-ups, reviews and retrospectives."
+      },
+      {
+        "q": "Technical background?",
+        "a": "I started as a full-stack engineer before moving into product at Yassir (YC W20) and MizaniyaPay."
+      }
+    ]
   }
 ]

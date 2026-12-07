@@ -62,6 +62,7 @@ export type Profile = {
   scheduled: boolean;
   countries: CountryCode[];
   seniority: string[];
+  roles?: string[];
   runTime: string;
   timezone: string;
   emailMode: "draft" | "auto";

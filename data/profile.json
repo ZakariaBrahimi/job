@@ -20,5 +20,14 @@
   "timezone": "Africa/Algiers",
   "emailMode": "draft",
   "remote": true,
-  "scheduled": false
+  "scheduled": false,
+  "roles": [
+    "Product Manager",
+    "Product Owner",
+    "Technical Product Owner",
+    "Scrum Master",
+    "Agile Coach",
+    "Agile Delivery Lead",
+    "ClickUp workspace / admin"
+  ]
 }
