@@ -35,9 +35,9 @@ export default function Settings() {
               <div className="flex items-center justify-between rounded-xl border border-dashed p-4">
                 <div>
                   <p className="text-sm font-medium">CV</p>
-                  <p className="text-xs text-muted-foreground">{profile.cvUploaded ? "Uploaded" : "Not added yet: send it to Claude in your session"}</p>
+                  <p className="text-xs text-muted-foreground">{profile.cvUploaded ? "Added · see the Resume page" : "Not added yet: send it to Claude in your session"}</p>
                 </div>
-                <Button variant="outline" size="sm" disabled><Upload /> Upload</Button>
+                <Button variant="outline" size="sm" asChild><a href="/resume"><Upload /> View</a></Button>
               </div>
             </CardContent>
           </Card>

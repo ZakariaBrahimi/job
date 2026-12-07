@@ -46,6 +46,7 @@ export function JobCard({ job, onOpen }: { job: Job; onOpen: () => void }) {
             <ArrowUpRight className="size-4 shrink-0 text-muted-foreground transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary" />
           </div>
           <div className="flex flex-wrap gap-1.5">
+            {job.match != null && <Badge variant={job.match >= 75 ? "success" : job.match >= 65 ? "info" : "outline"}>{job.match}% match</Badge>}
             <Badge variant="outline">
               {c.flag} {job.city}
             </Badge>

@@ -32,6 +32,7 @@ export function JobSheet({ job, onOpenChange }: { job: Job | null; onOpenChange:
                 </div>
               </div>
               <div className="mt-4 flex flex-wrap gap-1.5">
+                {job.match != null && <Badge variant={job.match >= 75 ? "success" : job.match >= 65 ? "info" : "outline"}>{job.match}% match</Badge>}
                 <Badge variant="outline">{job.seniority}</Badge>
                 <Badge variant="outline">{job.platform}</Badge>
                 {job.salary && <Badge variant="success">{job.salary}</Badge>}

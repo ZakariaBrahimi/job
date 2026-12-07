@@ -5,7 +5,7 @@ import { motion } from "motion/react";
 import { NAV } from "@/components/nav";
 import { cn } from "@/lib/utils";
 
-const MOBILE = ["/", "/jobs", "/pipeline", "/mostaql", "/settings"];
+const MOBILE = ["/", "/jobs", "/pipeline", "/mostaql", "/resume"];
 
 export function BottomNav() {
   const pathname = usePathname();
