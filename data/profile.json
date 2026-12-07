@@ -16,11 +16,11 @@
     "Mid",
     "Senior"
   ],
-  "runTime": "08:00",
+  "runTime": "07:39",
   "timezone": "Africa/Algiers",
   "emailMode": "draft",
   "remote": true,
-  "scheduled": false,
+  "scheduled": true,
   "roles": [
     "Product Manager",
     "Product Owner",
