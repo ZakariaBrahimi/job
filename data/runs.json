@@ -1,5 +1,24 @@
 [
   {
+    "id": "run-2026-12-07-verify",
+    "date": "2026-12-07T22:00:00Z",
+    "found": 1,
+    "prepared": 5,
+    "applied": 0,
+    "emailsSent": 0,
+    "sources": [
+      "Workable",
+      "Salt",
+      "IxDF Jobs",
+      "Wellfound",
+      "GulfTalent",
+      "Citi Careers",
+      "Truescho",
+      "Qureos"
+    ],
+    "summary": "Checked all 29 postings: 13 closed, 4 confirmed open, 12 could not be verified (sites block automated checks). Added an open Payments PM role in Dubai and wrote personalised letters for the 5 open top picks: Salt payments role, Foodics, Mynt Labs, PhazeRo and Scale AI."
+  },
+  {
     "id": "run-2026-12-07-gulf",
     "date": "2026-12-07T21:00:00Z",
     "found": 14,

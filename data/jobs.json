@@ -1,281 +1,214 @@
 [
   {
-    "id": "zaincash-pm",
-    "title": "Product Manager Senior Specialist",
-    "company": "ZainCash",
-    "city": "Amman",
-    "country": "JO",
-    "platform": "Workable",
-    "url": "https://apply.workable.com/zaincash-jordan/jobs/view/586E852629",
-    "postedAt": "2026-09-06",
+    "id": "salt-payments-pm-dxb",
+    "title": "Payments Product Manager",
+    "company": "Retail group (via Salt)",
+    "city": "Dubai",
+    "country": "AE",
+    "platform": "Salt",
+    "url": "https://welovesalt.com/jobs/payments-product-manager-715367",
+    "postedAt": "2026-11-23",
     "salary": null,
-    "seniority": "Senior",
+    "seniority": "Mid",
     "tags": [
-      "Fintech",
-      "Payments"
+      "Payments",
+      "Checkout",
+      "Wallets",
+      "BNPL",
+      "GCC",
+      "Top pick"
     ],
-    "applyMethod": "form",
+    "applyMethod": "portal",
     "status": "prepared",
-    "match": 88,
+    "match": 86,
     "foundAt": "2026-12-07",
-    "coverLetter": "Dear ZainCash Hiring Team,\n\nI am applying for the Product Manager Senior Specialist role in Amman. ZainCash is the kind of mobile wallet I build every day at MizaniyaPay: transfers, top-ups, withdrawals and agent networks for cash-first users.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to ZainCash.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Payments Product Manager role in Dubai. Owning the payments experience across several brands and GCC markets, from cards and wallets to BNPL and local methods, is the closest match I have seen to the work I do today.\n\nAt MizaniyaPay I am the Product Manager for a full payments ecosystem in Algeria. On the merchant side I shipped payment gateway integration, payment acceptance, transaction tracking and financial reporting for businesses. On the consumer side I defined and launched a wallet with send, receive and request money, top-ups, withdrawals and recharges. I also designed a nationwide agent network so that cash-first customers can deposit and withdraw at physical points, which taught me how much payment-method mix matters in markets where cash and cash-on-delivery are still strong.\n\nYour role asks for someone who owns the backlog from discovery to release and works with engineering, analytics, finance, operations and compliance. That is my day-to-day: I lead three cross-functional teams, write requirements and user stories, run sprint rituals, and align the CEO, operations, marketing and investors on launch plans and KPIs. I set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and conversion, which is how I would approach checkout performance across your brands.\n\nMy hands-on payments experience is in Algeria rather than the GCC, so I would be learning Mada and 3DS2 specifics on the ground, but the core problems (gateway integrations, acceptance rates, reconciliation and reporting) are the same ones I solve now. Before MizaniyaPay I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience in a high-volume consumer app.\n\nI work in Arabic, English and French and would welcome a conversation about the role.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
     "answers": [
       {
         "q": "Why are you interested in this role?",
-        "a": "ZainCash is the kind of mobile wallet I build every day at MizaniyaPay: transfers, top-ups, withdrawals and agent networks for cash-first users. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+        "a": "It is the closest match to what I do today: owning payments end to end across merchants and consumers. At MizaniyaPay I shipped gateway integration, payment acceptance, transaction tracking and reporting, and launched a consumer wallet. Doing this across several retail brands and GCC markets is the next step I want."
       },
       {
-        "q": "What is your most relevant experience?",
-        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+        "q": "Describe your payments experience.",
+        "a": "Product Manager at MizaniyaPay since Sep 2025: merchant platform (payment gateway integration, acceptance, transaction tracking, financial reporting), consumer wallet (send, receive, request money, top-ups, withdrawals, recharges) and a nationwide agent network for cash deposits and withdrawals. I lead three cross-functional teams and own the roadmap across all three products."
       },
       {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+        "q": "How do you measure checkout or payment performance?",
+        "a": "I instrument funnels and events with Mixpanel, PostHog, Firebase and GA4, use Microsoft Clarity session recordings to find friction, and track success, failure and drop-off by payment method and step, then prioritise fixes by impact."
       },
       {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+        "q": "Experience with GCC payment methods (Mada, 3DS2, BNPL)?",
+        "a": "My hands-on payments work is in Algeria (gateway, wallet, agent network). I have not yet worked directly with Mada or GCC BNPL providers, but the integration, acceptance and reconciliation problems are the same ones I handle today, and I ramp up quickly on new rails."
       }
-    ]
+    ],
+    "note": "Owns payments across seven retail brands in multiple GCC markets. Asks for 4+ years in product and 2+ years hands-on payments. Verified open on 2026-12-07."
   },
   {
     "id": "foodics-spm",
     "title": "Senior Product Manager",
     "company": "Foodics",
-    "city": "Amman",
-    "country": "JO",
+    "city": "UAE (Remote)",
+    "country": "AE",
     "platform": "Workable",
     "url": "https://apply.workable.com/foodics/jobs/view/085AB927AD",
-    "postedAt": "2026-07-04",
+    "postedAt": "2026-11-30",
     "salary": null,
     "seniority": "Senior",
     "tags": [
       "SaaS",
-      "Restaurant tech"
+      "Restaurant tech",
+      "Mobile ordering",
+      "Remote",
+      "Top pick"
     ],
     "applyMethod": "form",
     "status": "prepared",
-    "match": 85,
+    "match": 84,
     "foundAt": "2026-12-07",
-    "coverLetter": "Dear Foodics Hiring Team,\n\nI am applying for the Senior Product Manager role in Amman. Foodics' restaurant and retail SaaS is very close to Mizan, the offline-first point-of-sale product I defined for neighbourhood shops.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Foodics.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "coverLetter": "Dear Foodics Hiring Team,\n\nI am applying for the Senior Product Manager role on your Quick Service Restaurants team. Helping restaurants let customers browse menus, order and pay, while making life easier for staff, sits right where my experience is: point-of-sale software and payments.\n\nOn a remote freelance basis I defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops, covering checkout, stock, customer credit, suppliers, cash closing and profit reports across Windows desktop, web and mobile, in Arabic, French and English. I designed its offline-first sync so the till keeps selling from a local database and syncs every minute when connectivity returns, and I set its pricing and go-to-market for the local market. In my full-time role as Product Manager at MizaniyaPay I own strategy and roadmap for a wallet, a merchant payment gateway and a nationwide agent network, leading three cross-functional teams.\n\nThe role asks for someone data-driven who can get hands-on in a complex operational environment. At MizaniyaPay I set up our analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) and run discovery, PRDs, sprints and go-to-market planning with operations, marketing and leadership. At Yassir (YC W20), a super app operating across the Maghreb, I owned the trip request and rider–driver matching experience in a high-volume, real-time consumer product, which is close to the speed and reliability that mobile ordering needs.\n\nI do not come from F&B directly, but retail POS and payments are its closest neighbours, and I have five years building digital products, from full-stack engineering to leading product teams.\n\nI would welcome the chance to discuss how I can contribute to Foodics.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
     "answers": [
       {
-        "q": "Why are you interested in this role?",
-        "a": "Foodics' restaurant and retail SaaS is very close to Mizan, the offline-first point-of-sale product I defined for neighbourhood shops. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
+        "q": "Why Foodics?",
+        "a": "Foodics combines what I have worked on most: point-of-sale software and payments for businesses. I defined Mizan, an offline-first POS for shops, and run a merchant payment gateway at MizaniyaPay, so mobile ordering and payment for restaurants is a natural next step."
       },
       {
-        "q": "What is your most relevant experience?",
-        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
+        "q": "Experience with B2B and B2C products?",
+        "a": "B2B: MizaniyaPay's merchant platform (gateway integration, acceptance, transaction tracking, reporting) and the Mizan POS for shops. B2C: MizaniyaPay's consumer wallet and Yassir's rider app, where I owned trip request and rider–driver matching."
       },
       {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+        "q": "Multi-market experience?",
+        "a": "Yassir operates across the Maghreb (45+ cities), and I build products in Arabic, French and English, including RTL interfaces, for different local conditions such as cash-first users and unstable connectivity."
       },
       {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+        "q": "How do you use data in product decisions?",
+        "a": "I set up Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4 at MizaniyaPay to follow funnels and behaviour, form hypotheses, test assumptions early and prioritise the backlog against KPIs."
       }
-    ]
+    ],
+    "note": "Verified open on 2026-12-07."
   },
   {
-    "id": "paytech-cards-pm-kw",
-    "title": "Cards Product Manager",
-    "company": "PayTech Group",
-    "city": "Kuwait City",
-    "country": "KW",
-    "platform": "Truescho",
-    "url": "https://truescho.com/jobs/cards-product-manager-paytech-kuwait",
+    "id": "myntlabs-pm-bh",
+    "title": "Product Manager",
+    "company": "Mynt Labs",
+    "city": "Manama",
+    "country": "BH",
+    "platform": "Wellfound",
+    "url": "https://wellfound.com/jobs/4965435-product-manager",
     "postedAt": null,
     "salary": null,
     "seniority": "Mid",
     "tags": [
-      "Payments",
-      "Cards",
-      "Fintech"
+      "Startup",
+      "Digital",
+      "Top pick"
     ],
     "applyMethod": "portal",
     "status": "prepared",
-    "match": 82,
+    "match": 74,
     "foundAt": "2026-12-07",
-    "coverLetter": "Dear PayTech Group Hiring Team,\n\nI am applying for the Cards Product Manager role in Kuwait City. Owning the lifecycle of card products builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to PayTech Group.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "coverLetter": "Dear Mynt Labs Hiring Team,\n\nI am applying for the Product Manager role in Bahrain. A studio that combines strong front-end experiences with AI and data infrastructure fits the way I like to work: close to design and engineering, and measured by real KPIs.\n\nThe role covers the full lifecycle, and that is what I do today as Product Manager at MizaniyaPay, a payments ecosystem in Algeria. I own the roadmap for three products (a consumer wallet, a merchant gateway and a nationwide agent network), lead three cross-functional teams, write requirements and user stories, run sprint planning, reviews and retros, and align stakeholders from the CEO to operations and marketing on launches and KPIs. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience.\n\nYou ask for comfort with data and with technical architecture. I set up MizaniyaPay's analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4) to monitor adoption and funnels, and I started my career as a full-stack developer (Python/Django, React, REST APIs, PostgreSQL), so I can discuss APIs and architecture credibly with engineers. On the studio side, I have done remote freelance product work for a product and growth studio, including an AI-assisted social media planner built on an MCP connector, so I know the pace of delivering for clients.\n\nI would welcome a conversation about joining your team.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
     "answers": [
       {
-        "q": "Why are you interested in this role?",
-        "a": "Owning the lifecycle of card products builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+        "q": "Why Mynt Labs?",
+        "a": "You build digital products that combine strong user experiences with AI and data, and you work across Bahrain, the UAE and Saudi Arabia. I have built consumer and merchant products, have studio experience delivering for clients, and work hands-on with AI tooling."
       },
       {
-        "q": "What is your most relevant experience?",
-        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+        "q": "Describe your product management experience.",
+        "a": "Product Manager at MizaniyaPay (wallet, merchant gateway, agent network; three cross-functional teams), Product Manager at Yassir (YC W20) owning trip request and rider–driver matching, and earlier Product Manager & Full-stack Developer at Sena Research. About 5 years in total building digital products."
       },
       {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+        "q": "How comfortable are you with data?",
+        "a": "I set up Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4 at MizaniyaPay to track funnels, adoption and KPIs, and use them to prioritise. I also have an engineering background with PostgreSQL and REST APIs."
       },
       {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
-  },
-  {
-    "id": "citi-payments-pm",
-    "title": "Payments Product Manager",
-    "company": "Citi",
-    "city": "Manama / Dubai",
-    "country": "BH",
-    "platform": "Citi Careers",
-    "url": "https://jobs.citi.com/job/dubai/payments-product-manager/287/94698362768",
-    "postedAt": "2026-05-01",
-    "salary": null,
-    "seniority": "Senior",
-    "tags": [
-      "Payments",
-      "Banking",
-      "Hybrid"
-    ],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 82,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Citi Hiring Team,\n\nI am applying for the Payments Product Manager role in Manama / Dubai. A payments product role at Citi matches the strategy and commercial work I do across wallet, gateway and agent products at MizaniyaPay.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Citi.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "A payments product role at Citi matches the strategy and commercial work I do across wallet, gateway and agent products at MizaniyaPay. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+        "q": "Do you need visa sponsorship?",
+        "a": "[Your answer needed: the posting says visa sponsorship is not available, but relocation is allowed.]"
       }
     ],
-    "note": "4+ years of product experience in financial services"
+    "note": "No visa sponsorship Verified open on 2026-12-07."
   },
   {
-    "id": "citi-country-pm",
-    "title": "Country Product Manager",
-    "company": "Citi",
-    "city": "Dubai / Manama",
-    "country": "AE",
-    "platform": "Citi Careers",
-    "url": "https://jobs.citi.com/job/dubai/country-product-manager/287/94689604720",
-    "postedAt": "2026-05-01",
-    "salary": null,
-    "seniority": "Senior",
-    "tags": [
-      "Banking",
-      "Fintech"
-    ],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 80,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Citi Hiring Team,\n\nI am applying for the Country Product Manager role in Dubai / Manama. A country product role in banking matches the work I do at MizaniyaPay across wallets, merchant acceptance and agent distribution.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Citi.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "A country product role in banking matches the work I do at MizaniyaPay across wallets, merchant acceptance and agent distribution. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ],
-    "note": "Also open for Seef, Bahrain"
-  },
-  {
-    "id": "cards-pm-om",
-    "title": "Cards Product Manager",
-    "company": "Confidential bank (via Qureos)",
+    "id": "phazero-ai-pm-om",
+    "title": "AI Product Manager",
+    "company": "PhazeRo",
     "city": "Muscat",
     "country": "OM",
-    "platform": "Qureos",
-    "url": "https://app.qureos.com/jobs/cards-product-manager-1771950743059",
-    "postedAt": null,
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "Banking",
-      "Cards"
-    ],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 80,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Cards Product Manager role in Muscat. A cards product role builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to your team.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "A cards product role builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ],
-    "note": "12-month term"
-  },
-  {
-    "id": "syarah-pm",
-    "title": "Product Manager",
-    "company": "Syarah",
-    "city": "Riyadh",
-    "country": "SA",
     "platform": "Workable",
-    "url": "https://apply.workable.com/syarah/jobs/view/75A09C590E",
-    "postedAt": null,
+    "url": "https://apply.workable.com/phazero/jobs/view/01B815A3E2",
+    "postedAt": "2026-09-29",
     "salary": null,
     "seniority": "Mid",
     "tags": [
-      "Marketplace",
-      "Automotive"
+      "AI",
+      "Hybrid",
+      "Top pick"
     ],
     "applyMethod": "form",
     "status": "prepared",
-    "match": 78,
+    "match": 70,
     "foundAt": "2026-12-07",
-    "coverLetter": "Dear Syarah Hiring Team,\n\nI am applying for the Product Manager role in Riyadh. Syarah's marketplace model is close to my experience at Yassir, where I owned the matching experience between two sides of a market.\n\nAt Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction. Today, as Product Manager at MizaniyaPay, I run three products (wallet, merchant gateway and agent network) with three cross-functional teams.\n\nI work from data: I set up Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4 to follow funnels and user behaviour, and I run discovery, PRDs, backlog prioritisation and sprint rituals with design and engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Syarah.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "coverLetter": "Dear PhazeRo Hiring Team,\n\nI am applying for the AI Product Manager role in Muscat. A client-facing role that turns business needs into clear requirements, delivers AI solutions through acceptance and launch, and keeps leadership and technical teams aligned is a good fit for how I work.\n\nAs Product Manager at MizaniyaPay I own discovery, requirements, roadmaps and delivery for three products and lead three cross-functional teams, aligning the CEO, operations, marketing and investors on priorities and launch plans. I write PRDs, user stories and acceptance criteria, run sprints, and manage scope, risks and dependencies through release.\n\nOn the AI side, my work is hands-on. In remote freelance work for a product and growth studio, I built an AI-assisted social media planner: an MCP connector lets an AI assistant draft posts and upload media, and clients approve every post in their portal before publishing. That project was the kind of balance your role describes: realistic about what AI can do, designed around client approval, and delivered in short increments. I also use automation and AI tools to run team workflows and reporting, and my background as a full-stack developer (Python/Django, React, LLM integrations and MCP) lets me assess feasibility and trade-offs with engineers and data scientists.\n\nI also bring client-facing delivery experience from a remote freelance ClickUp project for a Saudi company, where I set up the workspace department by department: marketing, product, dashboards and reporting.\n\nI work in Arabic, English and French and would welcome the chance to discuss how I can help PhazeRo's clients.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
     "answers": [
       {
-        "q": "Why are you interested in this role?",
-        "a": "Syarah's marketplace model is close to my experience at Yassir, where I owned the matching experience between two sides of a market. At Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction."
+        "q": "Describe your experience with AI products.",
+        "a": "I built an AI-assisted social media planner where an MCP connector lets an AI assistant draft posts and upload media, with client approval before publishing. I also use automation and AI tools for team workflows and reporting, and I have hands-on technical experience with LLM integrations and MCP."
       },
       {
-        "q": "What is your most relevant experience?",
-        "a": "At Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction. Today, as Product Manager at MizaniyaPay, I run three products (wallet, merchant gateway and agent network) with three cross-functional teams."
+        "q": "How do you handle requirements and client acceptance?",
+        "a": "I turn business needs into PRDs, user stories and acceptance criteria, agree milestones and what 'done' means up front, track scope, risks and dependencies through delivery, and close with structured acceptance and sign-off."
       },
       {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+        "q": "Experience with senior stakeholders?",
+        "a": "At MizaniyaPay I align the CEO, marketing, operations and investors on priorities, launch plans and product KPIs across three products."
       },
       {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+        "q": "Why PhazeRo?",
+        "a": "The role combines what I enjoy most: client-facing discovery, clear requirements, and delivering AI that creates measurable value without overselling what the technology can do."
       }
-    ]
+    ],
+    "note": "Verified open on 2026-12-07."
+  },
+  {
+    "id": "ai-apps-pm-kw",
+    "title": "Product Manager, AI Applications",
+    "company": "Scale AI",
+    "city": "Kuwait City",
+    "country": "KW",
+    "platform": "IxDF Jobs",
+    "url": "https://ixdf.org/jobs/product-manager-ai-applications-kuwait-city",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "AI",
+      "GenAI",
+      "Public sector",
+      "Top pick"
+    ],
+    "applyMethod": "portal",
+    "status": "prepared",
+    "match": 68,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Scale AI Hiring Team,\n\nI am applying for the Product Manager, AI Applications role on your Global Public Sector team in Kuwait City. Scoping custom AI applications with clients, validating them quickly with MVPs and taking the best to production is the kind of forward-deployed product work I want to do next.\n\nI build AI products hands-on. In remote freelance work for a product and growth studio, I built an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media, while clients approve every post before publishing. I started my career as a full-stack developer (Python/Django, React, REST APIs, PostgreSQL), and I still work directly with LLM integrations and MCP, which lets me prototype quickly and challenge assumptions with engineers and ML engineers.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, lead three cross-functional teams and present priorities and KPIs to the CEO and investors. Before that, at Yassir (YC W20), I owned the trip request and rider–driver matching experience. I am a native Arabic speaker and also work in English and French, and I design for local conditions across the region.\n\nMy AI work so far has been in product tooling rather than large government programmes, but the core of the role (client workshops, scoping use cases into a roadmap with success metrics, fast MVPs and cross-functional delivery) is how I already work.\n\nI would welcome the chance to discuss the role.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Describe an AI-powered product you have built.",
+        "a": "An AI-assisted social media planner: an MCP connector lets an AI assistant draft posts and upload media, and clients approve every post in their portal before publishing. I scoped it, designed the approval flow and worked hands-on on the integration."
+      },
+      {
+        "q": "How technical are you?",
+        "a": "I started as a full-stack developer (Python/Django, JavaScript/React, PostgreSQL, REST APIs) and work directly with LLM integrations and MCP, so I can prototype, assess feasibility and discuss trade-offs with engineers and ML engineers."
+      },
+      {
+        "q": "Arabic proficiency?",
+        "a": "Arabic is my native language, written and spoken. I also work professionally in English and French."
+      },
+      {
+        "q": "Client-facing experience?",
+        "a": "I run discovery workshops and align senior stakeholders (CEO, investors, operations) at MizaniyaPay, and delivered client projects remotely, including a department-by-department ClickUp workspace setup for a Saudi company."
+      }
+    ],
+    "note": "Verified open on 2026-12-07."
   },
   {
     "id": "gt-sme-card-pm-kw",
@@ -316,7 +249,7 @@
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
     ],
-    "note": "6-month renewable contract"
+    "note": "6-month renewable contract Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "discovered-pm2",
@@ -355,7 +288,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "hirefellows-head-product-bh",
@@ -395,202 +329,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
-  },
-  {
-    "id": "phazero-ai-pm-om",
-    "title": "AI Product Manager",
-    "company": "PhazeRo",
-    "city": "Muscat",
-    "country": "OM",
-    "platform": "Workable",
-    "url": "https://apply.workable.com/phazero/jobs/view/01B815A3E2",
-    "postedAt": "2026-09-29",
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "AI",
-      "Hybrid"
     ],
-    "applyMethod": "form",
-    "status": "prepared",
-    "match": 74,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear PhazeRo Hiring Team,\n\nI am applying for the AI Product Manager role in Muscat. PhazeRo's AI product role is where my product and engineering backgrounds meet: I already design and ship AI-assisted features.\n\nAlongside my role as Product Manager at MizaniyaPay, where I run three products and three cross-functional teams, I build with AI hands-on: I designed an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media while clients approve every post before publishing, and I use automation and AI tools to run team workflows and reporting.\n\nMy engineering background (Python/Django, React, REST APIs, LLM integrations and MCP) means I can scope AI features realistically, discuss trade-offs with engineers and measure results with proper analytics (Mixpanel, PostHog, GA4).\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to PhazeRo.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "PhazeRo's AI product role is where my product and engineering backgrounds meet: I already design and ship AI-assisted features. Alongside my role as Product Manager at MizaniyaPay, where I run three products and three cross-functional teams, I build with AI hands-on: I designed an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media while clients approve every post before publishing, and I use automation and AI tools to run team workflows and reporting.."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "Alongside my role as Product Manager at MizaniyaPay, where I run three products and three cross-functional teams, I build with AI hands-on: I designed an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media while clients approve every post before publishing, and I use automation and AI tools to run team workflows and reporting."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
-  },
-  {
-    "id": "accellor-spm-dxb",
-    "title": "Senior Product Manager",
-    "company": "Accellor",
-    "city": "Dubai",
-    "country": "AE",
-    "platform": "Workable",
-    "url": "https://apply.workable.com/accellor/jobs/view/94C55AE7A5",
-    "postedAt": "2026-09-07",
-    "salary": null,
-    "seniority": "Senior",
-    "tags": [
-      "B2B",
-      "Digital"
-    ],
-    "applyMethod": "form",
-    "status": "prepared",
-    "match": 72,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Accellor Hiring Team,\n\nI am applying for the Senior Product Manager role in Dubai. Accellor's focus on B2B digital products is close to what I do daily: turning business needs into roadmaps that engineering teams can ship.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Accellor.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "Accellor's focus on B2B digital products is close to what I do daily: turning business needs into roadmaps that engineering teams can ship. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
-  },
-  {
-    "id": "maqsam-pm",
-    "title": "Product Manager",
-    "company": "Maqsam",
-    "city": "Amman",
-    "country": "JO",
-    "platform": "Workable",
-    "url": "https://apply.workable.com/maqsam/jobs/view/A46A7A1B19",
-    "postedAt": "2026-07-12",
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "SaaS",
-      "Hybrid"
-    ],
-    "applyMethod": "form",
-    "status": "prepared",
-    "match": 72,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Maqsam Hiring Team,\n\nI am applying for the Product Manager role in Amman. Maqsam's communications SaaS for businesses across the region fits my experience building multilingual (Arabic, French, English) products for local markets.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Maqsam.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "Maqsam's communications SaaS for businesses across the region fits my experience building multilingual (Arabic, French, English) products for local markets. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
-  },
-  {
-    "id": "ai-apps-pm-kw",
-    "title": "Product Manager, AI Applications",
-    "company": "Confidential (via IxDF)",
-    "city": "Kuwait City",
-    "country": "KW",
-    "platform": "IxDF Jobs",
-    "url": "https://ixdf.org/jobs/product-manager-ai-applications-kuwait-city",
-    "postedAt": null,
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "AI"
-    ],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 72,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Product Manager, AI Applications role in Kuwait City. Building AI applications is where my product and engineering backgrounds meet: I already design and ship AI-assisted features.\n\nAlongside my role as Product Manager at MizaniyaPay, where I run three products and three cross-functional teams, I build with AI hands-on: I designed an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media while clients approve every post before publishing, and I use automation and AI tools to run team workflows and reporting.\n\nMy engineering background (Python/Django, React, REST APIs, LLM integrations and MCP) means I can scope AI features realistically, discuss trade-offs with engineers and measure results with proper analytics (Mixpanel, PostHog, GA4).\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to your team.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "Building AI applications is where my product and engineering backgrounds meet: I already design and ship AI-assisted features. Alongside my role as Product Manager at MizaniyaPay, where I run three products and three cross-functional teams, I build with AI hands-on: I designed an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media while clients approve every post before publishing, and I use automation and AI tools to run team workflows and reporting.."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "Alongside my role as Product Manager at MizaniyaPay, where I run three products and three cross-functional teams, I build with AI hands-on: I designed an AI-assisted social media planner in which an MCP connector lets an AI assistant draft posts and upload media while clients approve every post before publishing, and I use automation and AI tools to run team workflows and reporting."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
-  },
-  {
-    "id": "ultimatepeaks-govtech",
-    "title": "Product Manager – GovTech / HRTech",
-    "company": "Ultimate Peaks",
-    "city": "Riyadh",
-    "country": "SA",
-    "platform": "Workable",
-    "url": "https://apply.workable.com/ultimate-peaks/jobs/view/D0D4B904FE",
-    "postedAt": null,
-    "salary": "SAR 5,000–15,000 / mo",
-    "seniority": "Mid",
-    "tags": [
-      "GovTech",
-      "HRTech",
-      "Hybrid"
-    ],
-    "applyMethod": "form",
-    "status": "prepared",
-    "match": 70,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Ultimate Peaks Hiring Team,\n\nI am applying for the Product Manager – GovTech / HRTech role in Riyadh. Building GovTech and HRTech products that real organisations rely on fits my experience structuring how teams and departments work.\n\nAs Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting.\n\nI bring structured delivery (PRDs, user stories, sprint planning, reviews and retros) together with product analytics (Mixpanel, PostHog, GA4) and automation and AI tools for reporting.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Ultimate Peaks.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "Building GovTech and HRTech products that real organisations rely on fits my experience structuring how teams and departments work. As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "gt-ai-pm-ksa",
@@ -628,86 +368,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
-  },
-  {
-    "id": "myntlabs-pm-bh",
-    "title": "Product Manager",
-    "company": "Mynt Labs",
-    "city": "Manama",
-    "country": "BH",
-    "platform": "Wellfound",
-    "url": "https://wellfound.com/jobs/4965435-product-manager",
-    "postedAt": null,
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "Startup",
-      "Digital"
     ],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 70,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Mynt Labs Hiring Team,\n\nI am applying for the Product Manager role in Manama. Mynt Labs' focus on core digital experiences fits my work on consumer journeys at Yassir and MizaniyaPay.\n\nAt Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction. Today, as Product Manager at MizaniyaPay, I run three products (wallet, merchant gateway and agent network) with three cross-functional teams.\n\nI work from data: I set up Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4 to follow funnels and user behaviour, and I run discovery, PRDs, backlog prioritisation and sprint rituals with design and engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Mynt Labs.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "Mynt Labs' focus on core digital experiences fits my work on consumer journeys at Yassir and MizaniyaPay. At Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "At Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction. Today, as Product Manager at MizaniyaPay, I run three products (wallet, merchant gateway and agent network) with three cross-functional teams."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ],
-    "note": "No visa sponsorship"
-  },
-  {
-    "id": "goodman-po-om",
-    "title": "Product Owner",
-    "company": "Goodman Masson (client)",
-    "city": "Muscat",
-    "country": "OM",
-    "platform": "Workable",
-    "url": "https://jobs.workable.com/jobs/bcd7a4cb-a875-4c35-a5a8-79b71a147680",
-    "postedAt": null,
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "Platform",
-      "On-site"
-    ],
-    "applyMethod": "form",
-    "status": "prepared",
-    "match": 70,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Product Owner role in Muscat. A Product Owner role running a platform end to end fits how I work: backlog, user stories and close collaboration with engineering.\n\nAs Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting.\n\nI bring structured delivery (PRDs, user stories, sprint planning, reviews and retros) together with product analytics (Mixpanel, PostHog, GA4) and automation and AI tools for reporting.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Goodman Masson.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "A Product Owner role running a platform end to end fits how I work: backlog, user stories and close collaboration with engineering. As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "gt-pm-digital-brand",
@@ -746,7 +408,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "apparel-pm",
@@ -785,7 +448,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "gt-pm-uae-661595",
@@ -821,7 +485,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "gt-pm-qatar",
@@ -857,43 +522,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
-  },
-  {
-    "id": "gt-spm-jordan",
-    "title": "Senior Product Manager",
-    "company": "Confidential (via GulfTalent)",
-    "city": "Amman",
-    "country": "JO",
-    "platform": "GulfTalent",
-    "url": "https://www.gulftalent.com/jordan/jobs/senior-product-manager-623615",
-    "postedAt": null,
-    "salary": null,
-    "seniority": "Senior",
-    "tags": [],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 65,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Senior Product Manager role in Amman. I am looking for a senior product role in Jordan where I can bring hands-on experience from payments and mobility.\n\nI am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience.\n\nI set up our analytics stack (Mixpanel, PostHog, Clarity, Firebase, GA4), automate team workflows with AI tools, and started my career as a full-stack engineer, which keeps my technical trade-offs grounded.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to your team.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "I am looking for a senior product role in Jordan where I can bring hands-on experience from payments and mobility. I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "conf-spm-kw",
@@ -929,7 +559,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "adg-pm-bh",
@@ -965,43 +596,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
-  },
-  {
-    "id": "neotech-pm-kw",
-    "title": "Product Manager",
-    "company": "Neo Tech",
-    "city": "Kuwait",
-    "country": "KW",
-    "platform": "Workable",
-    "url": "https://apply.workable.com/neo-tech/jobs/view/5188D61A2A",
-    "postedAt": null,
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [],
-    "applyMethod": "form",
-    "status": "prepared",
-    "match": 64,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Neo Tech Hiring Team,\n\nI am applying for the Product Manager role in Kuwait. I would like to bring my experience in payments and marketplace products to Neo Tech's product team.\n\nI am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience.\n\nI set up our analytics stack (Mixpanel, PostHog, Clarity, Firebase, GA4), automate team workflows with AI tools, and started my career as a full-stack engineer, which keeps my technical trade-offs grounded.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Neo Tech.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "I would like to bring my experience in payments and marketplace products to Neo Tech's product team. I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
+    ],
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "qiddiya-tpm",
@@ -1040,46 +636,8 @@
         "q": "Which tools do you use?",
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
-    ]
-  },
-  {
-    "id": "kalaam-pm-bh",
-    "title": "Product Manager – Voice & Collaboration",
-    "company": "Kalaam Telecom",
-    "city": "Manama",
-    "country": "BH",
-    "platform": "Truescho",
-    "url": "https://truescho.com/en/jobs/product-manager-voice-collaboration-kalaam-telecom-bahrain",
-    "postedAt": "2026-02-28",
-    "salary": null,
-    "seniority": "Mid",
-    "tags": [
-      "Telecom",
-      "B2B"
     ],
-    "applyMethod": "portal",
-    "status": "prepared",
-    "match": 58,
-    "foundAt": "2026-12-07",
-    "coverLetter": "Dear Kalaam Telecom Hiring Team,\n\nI am applying for the Product Manager – Voice & Collaboration role in Manama. Voice and collaboration products for businesses are B2B platforms where clear roadmaps and good delivery matter, which is where I am strongest.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Kalaam Telecom.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
-    "answers": [
-      {
-        "q": "Why are you interested in this role?",
-        "a": "Voice and collaboration products for businesses are B2B platforms where clear roadmaps and good delivery matter, which is where I am strongest. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
-      },
-      {
-        "q": "What is your most relevant experience?",
-        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
-      },
-      {
-        "q": "Tell us about yourself.",
-        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
-      },
-      {
-        "q": "Which tools do you use?",
-        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
-      }
-    ]
+    "note": "Could not verify if still open: the site blocks automated checks (2026-12-07)."
   },
   {
     "id": "omanair-pm-om",
@@ -1119,6 +677,523 @@
         "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
       }
     ],
-    "note": "Asks for 3+ years in the HR/ERP domain"
+    "note": "Asks for 3+ years in the HR/ERP domain Could not verify if still open: the site blocks automated checks (2026-12-07)."
+  },
+  {
+    "id": "zaincash-pm",
+    "title": "Product Manager Senior Specialist",
+    "company": "ZainCash",
+    "city": "Amman",
+    "country": "JO",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/zaincash-jordan/jobs/view/586E852629",
+    "postedAt": "2026-09-06",
+    "salary": null,
+    "seniority": "Senior",
+    "tags": [
+      "Fintech",
+      "Payments"
+    ],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 88,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear ZainCash Hiring Team,\n\nI am applying for the Product Manager Senior Specialist role in Amman. ZainCash is the kind of mobile wallet I build every day at MizaniyaPay: transfers, top-ups, withdrawals and agent networks for cash-first users.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to ZainCash.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "ZainCash is the kind of mobile wallet I build every day at MizaniyaPay: transfers, top-ups, withdrawals and agent networks for cash-first users. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "paytech-cards-pm-kw",
+    "title": "Cards Product Manager",
+    "company": "PayTech Group",
+    "city": "Kuwait City",
+    "country": "KW",
+    "platform": "Truescho",
+    "url": "https://truescho.com/jobs/cards-product-manager-paytech-kuwait",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "Payments",
+      "Cards",
+      "Fintech"
+    ],
+    "applyMethod": "portal",
+    "status": "skipped",
+    "match": 82,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear PayTech Group Hiring Team,\n\nI am applying for the Cards Product Manager role in Kuwait City. Owning the lifecycle of card products builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to PayTech Group.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "Owning the lifecycle of card products builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "citi-payments-pm",
+    "title": "Payments Product Manager",
+    "company": "Citi",
+    "city": "Manama / Dubai",
+    "country": "BH",
+    "platform": "Citi Careers",
+    "url": "https://jobs.citi.com/job/dubai/payments-product-manager/287/94698362768",
+    "postedAt": "2026-05-01",
+    "salary": null,
+    "seniority": "Senior",
+    "tags": [
+      "Payments",
+      "Banking",
+      "Hybrid"
+    ],
+    "applyMethod": "portal",
+    "status": "skipped",
+    "match": 82,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Citi Hiring Team,\n\nI am applying for the Payments Product Manager role in Manama / Dubai. A payments product role at Citi matches the strategy and commercial work I do across wallet, gateway and agent products at MizaniyaPay.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Citi.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "A payments product role at Citi matches the strategy and commercial work I do across wallet, gateway and agent products at MizaniyaPay. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "citi-country-pm",
+    "title": "Country Product Manager",
+    "company": "Citi",
+    "city": "Dubai / Manama",
+    "country": "AE",
+    "platform": "Citi Careers",
+    "url": "https://jobs.citi.com/job/dubai/country-product-manager/287/94689604720",
+    "postedAt": "2026-05-01",
+    "salary": null,
+    "seniority": "Senior",
+    "tags": [
+      "Banking",
+      "Fintech"
+    ],
+    "applyMethod": "portal",
+    "status": "skipped",
+    "match": 80,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Citi Hiring Team,\n\nI am applying for the Country Product Manager role in Dubai / Manama. A country product role in banking matches the work I do at MizaniyaPay across wallets, merchant acceptance and agent distribution.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Citi.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "A country product role in banking matches the work I do at MizaniyaPay across wallets, merchant acceptance and agent distribution. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "cards-pm-om",
+    "title": "Cards Product Manager",
+    "company": "Confidential bank (via Qureos)",
+    "city": "Muscat",
+    "country": "OM",
+    "platform": "Qureos",
+    "url": "https://app.qureos.com/jobs/cards-product-manager-1771950743059",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "Banking",
+      "Cards"
+    ],
+    "applyMethod": "portal",
+    "status": "skipped",
+    "match": 80,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Cards Product Manager role in Muscat. A cards product role builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting.\n\nAt MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs.\n\nI also set up our product analytics stack (Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4) to follow funnels and adoption, and built the team's ClickUp workspace from scratch to run planning and delivery.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to your team.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "A cards product role builds directly on my payments work: wallet flows, merchant acceptance and transaction reporting. At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "At MizaniyaPay I am the Product Manager across a full payments ecosystem: a consumer wallet (send, receive and request money, top-ups, withdrawals and recharges), a merchant platform with payment gateway integration, acceptance, transaction tracking and financial reporting, and a nationwide agent network of physical selling points that brings cash-first customers onto the platform. I lead three cross-functional teams and align the CEO, operations, marketing and investors on launch plans and product KPIs."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "syarah-pm",
+    "title": "Product Manager",
+    "company": "Syarah",
+    "city": "Riyadh",
+    "country": "SA",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/syarah/jobs/view/75A09C590E",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "Marketplace",
+      "Automotive"
+    ],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 78,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Syarah Hiring Team,\n\nI am applying for the Product Manager role in Riyadh. Syarah's marketplace model is close to my experience at Yassir, where I owned the matching experience between two sides of a market.\n\nAt Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction. Today, as Product Manager at MizaniyaPay, I run three products (wallet, merchant gateway and agent network) with three cross-functional teams.\n\nI work from data: I set up Mixpanel, PostHog, Microsoft Clarity, Firebase and GA4 to follow funnels and user behaviour, and I run discovery, PRDs, backlog prioritisation and sprint rituals with design and engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Syarah.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "Syarah's marketplace model is close to my experience at Yassir, where I owned the matching experience between two sides of a market. At Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "At Yassir (YC W20), the leading super app in the Maghreb, I was Product Manager in the Trip Request squad, owning the trip request and rider–driver matching experience and shipping features that improved ride efficiency and customer satisfaction. Today, as Product Manager at MizaniyaPay, I run three products (wallet, merchant gateway and agent network) with three cross-functional teams."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "accellor-spm-dxb",
+    "title": "Senior Product Manager",
+    "company": "Accellor",
+    "city": "Dubai",
+    "country": "AE",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/accellor/jobs/view/94C55AE7A5",
+    "postedAt": "2026-09-07",
+    "salary": null,
+    "seniority": "Senior",
+    "tags": [
+      "B2B",
+      "Digital"
+    ],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 72,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Accellor Hiring Team,\n\nI am applying for the Senior Product Manager role in Dubai. Accellor's focus on B2B digital products is close to what I do daily: turning business needs into roadmaps that engineering teams can ship.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Accellor.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "Accellor's focus on B2B digital products is close to what I do daily: turning business needs into roadmaps that engineering teams can ship. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "maqsam-pm",
+    "title": "Product Manager",
+    "company": "Maqsam",
+    "city": "Amman",
+    "country": "JO",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/maqsam/jobs/view/A46A7A1B19",
+    "postedAt": "2026-07-12",
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "SaaS",
+      "Hybrid"
+    ],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 72,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Maqsam Hiring Team,\n\nI am applying for the Product Manager role in Amman. Maqsam's communications SaaS for businesses across the region fits my experience building multilingual (Arabic, French, English) products for local markets.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Maqsam.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "Maqsam's communications SaaS for businesses across the region fits my experience building multilingual (Arabic, French, English) products for local markets. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "ultimatepeaks-govtech",
+    "title": "Product Manager – GovTech / HRTech",
+    "company": "Ultimate Peaks",
+    "city": "Riyadh",
+    "country": "SA",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/ultimate-peaks/jobs/view/D0D4B904FE",
+    "postedAt": null,
+    "salary": "SAR 5,000–15,000 / mo",
+    "seniority": "Mid",
+    "tags": [
+      "GovTech",
+      "HRTech",
+      "Hybrid"
+    ],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 70,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Ultimate Peaks Hiring Team,\n\nI am applying for the Product Manager – GovTech / HRTech role in Riyadh. Building GovTech and HRTech products that real organisations rely on fits my experience structuring how teams and departments work.\n\nAs Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting.\n\nI bring structured delivery (PRDs, user stories, sprint planning, reviews and retros) together with product analytics (Mixpanel, PostHog, GA4) and automation and AI tools for reporting.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Ultimate Peaks.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "Building GovTech and HRTech products that real organisations rely on fits my experience structuring how teams and departments work. As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "goodman-po-om",
+    "title": "Product Owner",
+    "company": "Goodman Masson (client)",
+    "city": "Muscat",
+    "country": "OM",
+    "platform": "Workable",
+    "url": "https://jobs.workable.com/jobs/bcd7a4cb-a875-4c35-a5a8-79b71a147680",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "Platform",
+      "On-site"
+    ],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 70,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Product Owner role in Muscat. A Product Owner role running a platform end to end fits how I work: backlog, user stories and close collaboration with engineering.\n\nAs Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting.\n\nI bring structured delivery (PRDs, user stories, sprint planning, reviews and retros) together with product analytics (Mixpanel, PostHog, GA4) and automation and AI tools for reporting.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Goodman Masson.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "A Product Owner role running a platform end to end fits how I work: backlog, user stories and close collaboration with engineering. As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "As Product Manager at MizaniyaPay I own the roadmap for three products and lead three cross-functional teams, and I built the company's ClickUp workspace from scratch to run planning and delivery across product, engineering and business teams. As a remote freelance project I also set up a Saudi company's ClickUp workspace department by department: marketing, product, dashboards and reporting."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "gt-spm-jordan",
+    "title": "Senior Product Manager",
+    "company": "Confidential (via GulfTalent)",
+    "city": "Amman",
+    "country": "JO",
+    "platform": "GulfTalent",
+    "url": "https://www.gulftalent.com/jordan/jobs/senior-product-manager-623615",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Senior",
+    "tags": [],
+    "applyMethod": "portal",
+    "status": "skipped",
+    "match": 65,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Hiring Manager,\n\nI am applying for the Senior Product Manager role in Amman. I am looking for a senior product role in Jordan where I can bring hands-on experience from payments and mobility.\n\nI am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience.\n\nI set up our analytics stack (Mixpanel, PostHog, Clarity, Firebase, GA4), automate team workflows with AI tools, and started my career as a full-stack engineer, which keeps my technical trade-offs grounded.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to your team.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "I am looking for a senior product role in Jordan where I can bring hands-on experience from payments and mobility. I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "neotech-pm-kw",
+    "title": "Product Manager",
+    "company": "Neo Tech",
+    "city": "Kuwait",
+    "country": "KW",
+    "platform": "Workable",
+    "url": "https://apply.workable.com/neo-tech/jobs/view/5188D61A2A",
+    "postedAt": null,
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [],
+    "applyMethod": "form",
+    "status": "skipped",
+    "match": 64,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Neo Tech Hiring Team,\n\nI am applying for the Product Manager role in Kuwait. I would like to bring my experience in payments and marketplace products to Neo Tech's product team.\n\nI am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience.\n\nI set up our analytics stack (Mixpanel, PostHog, Clarity, Firebase, GA4), automate team workflows with AI tools, and started my career as a full-stack engineer, which keeps my technical trade-offs grounded.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Neo Tech.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "I would like to bring my experience in payments and marketplace products to Neo Tech's product team. I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "I am currently Product Manager at MizaniyaPay, a payments ecosystem in Algeria, where I own strategy and roadmap across a consumer wallet, a merchant gateway and a nationwide agent network and lead three cross-functional teams. Before that I was Product Manager at Yassir (YC W20), owning the trip request and rider–driver matching experience."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
+  },
+  {
+    "id": "kalaam-pm-bh",
+    "title": "Product Manager – Voice & Collaboration",
+    "company": "Kalaam Telecom",
+    "city": "Manama",
+    "country": "BH",
+    "platform": "Truescho",
+    "url": "https://truescho.com/en/jobs/product-manager-voice-collaboration-kalaam-telecom-bahrain",
+    "postedAt": "2026-02-28",
+    "salary": null,
+    "seniority": "Mid",
+    "tags": [
+      "Telecom",
+      "B2B"
+    ],
+    "applyMethod": "portal",
+    "status": "skipped",
+    "match": 58,
+    "foundAt": "2026-12-07",
+    "coverLetter": "Dear Kalaam Telecom Hiring Team,\n\nI am applying for the Product Manager – Voice & Collaboration role in Manama. Voice and collaboration products for businesses are B2B platforms where clear roadmaps and good delivery matter, which is where I am strongest.\n\nAs Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial.\n\nI measure products with Mixpanel, PostHog, Clarity and GA4, and I am technical enough (Python/Django, React, PostgreSQL) to make sound trade-offs with engineering.\n\nI work in Arabic, English and French and design for local conditions, from cash-first users to unreliable connectivity. I would welcome the chance to discuss how I can contribute to Kalaam Telecom.\n\nBest regards,\nZakaria Abdessamed Brahimi\nbrahimi.zakaria.abdessamed@gmail.com · +213 665 915 411\nlinkedin.com/in/zakariaabdessamed",
+    "answers": [
+      {
+        "q": "Why are you interested in this role?",
+        "a": "Voice and collaboration products for businesses are B2B platforms where clear roadmaps and good delivery matter, which is where I am strongest. As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses."
+      },
+      {
+        "q": "What is your most relevant experience?",
+        "a": "As Product Manager at MizaniyaPay I own strategy and roadmap for three products, including a merchant platform with payment acceptance, transaction tracking and financial reporting for businesses. On a freelance basis I also defined Mizan, an offline-first point-of-sale SaaS for neighbourhood shops covering checkout, stock, customer credit, suppliers, cash closing and profit reports, in Arabic, French and English, with DZD pricing plans and a 14-day no-card trial."
+      },
+      {
+        "q": "Tell us about yourself.",
+        "a": "I am a product manager with 5 years building digital products, from full-stack engineering to leading three product teams. I am currently Product Manager at MizaniyaPay (wallet, merchant gateway and agent network) and was previously Product Manager at Yassir (YC W20). I work in Arabic, English and French."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Product delivery: Jira, Notion, ClickUp, Miro, Figma. Analytics: Mixpanel, PostHog, Microsoft Clarity, Firebase and Google Analytics 4. I also use automation and AI tools for workflows and reporting."
+      }
+    ],
+    "note": "Posting closed or removed (checked 2026-12-07)."
   }
 ]
