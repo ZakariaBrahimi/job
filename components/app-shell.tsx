@@ -62,7 +62,7 @@ function Brand() {
 
 function AgentStatus() {
   const last = runs[0];
-  const ready = profile.cvUploaded;
+  const ready = profile.scheduled;
   return (
     <div className="glass rounded-2xl p-4">
       <div className="flex items-center gap-2">
@@ -70,7 +70,7 @@ function AgentStatus() {
           <span className={cn("absolute inline-flex size-full animate-ping rounded-full opacity-60", ready ? "bg-emerald-400" : "bg-amber-400")} />
           <span className={cn("relative inline-flex size-2.5 rounded-full", ready ? "bg-emerald-400" : "bg-amber-400")} />
         </span>
-        <p className="text-xs font-medium">{ready ? "Agent scheduled" : "Setup pending · add CV"}</p>
+        <p className="text-xs font-medium">{ready ? "Agent scheduled" : profile.cvUploaded ? "CV added · schedule pending" : "Setup pending · add CV"}</p>
       </div>
       <p className="mt-2 text-xs text-muted-foreground">
         {ready ? "Daily" : "Planned daily"} at {profile.runTime} · {profile.timezone}

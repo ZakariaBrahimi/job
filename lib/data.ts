@@ -59,6 +59,7 @@ export type Profile = {
   name: string;
   headline: string;
   cvUploaded: boolean;
+  scheduled: boolean;
   countries: CountryCode[];
   seniority: string[];
   runTime: string;

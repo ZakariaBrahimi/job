@@ -50,7 +50,7 @@ export default function Overview() {
     { done: true, label: "Target countries set", desc: "Gulf + Levant", icon: CheckCircle2 },
     { done: profile.cvUploaded, label: "Upload your CV", desc: "Needed to tailor letters & answers", icon: Upload },
     { done: false, label: "Connect Gmail", desc: "To send applications by email", icon: Mail },
-    { done: false, label: "Schedule the daily run", desc: `Every day at ${profile.runTime}`, icon: Clock },
+    { done: profile.scheduled, label: "Schedule the daily run", desc: `Every day at ${profile.runTime}`, icon: Clock },
   ];
   const setupPct = Math.round((setup.filter((s) => s.done).length / setup.length) * 100);
   const hour = new Date().getHours();

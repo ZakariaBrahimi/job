@@ -1,5 +1,24 @@
 [
   {
+    "id": "run-2026-12-07-gulf",
+    "date": "2026-12-07T21:00:00Z",
+    "found": 14,
+    "prepared": 0,
+    "applied": 0,
+    "emailsSent": 0,
+    "sources": [
+      "Workable",
+      "GulfTalent",
+      "JobXDubai",
+      "Citi Careers",
+      "Truescho",
+      "Wellfound",
+      "Qureos",
+      "IxDF Jobs"
+    ],
+    "summary": "Added Kuwait, Bahrain and Oman: 14 new product roles, strongest fits are payments and cards roles (PayTech, Citi, Hire Fellows). CV received."
+  },
+  {
     "id": "run-2026-12-07",
     "date": "2026-12-07T12:00:00Z",
     "found": 15,

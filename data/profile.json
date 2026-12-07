@@ -1,7 +1,7 @@
 {
   "name": "Zakaria",
-  "headline": "Product Manager",
-  "cvUploaded": false,
+  "headline": "Product Manager \u00b7 Fintech & SaaS",
+  "cvUploaded": true,
   "countries": [
     "AE",
     "SA",
@@ -20,5 +20,6 @@
   "runTime": "08:00",
   "timezone": "Africa/Algiers",
   "emailMode": "draft",
-  "remote": true
+  "remote": true,
+  "scheduled": false
 }
